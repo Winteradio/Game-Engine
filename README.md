@@ -45,10 +45,11 @@ git clone --recursive https://github.com/Winteradio/Game-Engine.git
 cd Game-Engine
 cmake -S . -B build
 cmake --build build --config Release
-./build/Release/GameEngine.exe
+cd build
+./Release/GameEngine.exe
 ```
 
-Run the executable from the repository root so it can find files under `asset/`.
+Run the executable from the `build` folder because it reads files from `../asset`.
 
 ## Limits
 
