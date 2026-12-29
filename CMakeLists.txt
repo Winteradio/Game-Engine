@@ -37,15 +37,16 @@ add_subdirectory(${CMAKE_SOURCE_DIR}/external/ECS ECS)
 set(GLM_BUILD_TESTS OFF CACHE BOOL "Build GLM tests" FORCE)
 add_subdirectory(${CMAKE_SOURCE_DIR}/external/glm glm)
 
-set(YAML_BUILD_SHARED_LIBS true)
-set(YAML_CPP_BUILD_TOOLS OFF)
-set(YAML_CPP_BUILD_TESTS OFF CACHE BOOL "" FORCE)
-set(YAML_CPP_INSTALL OFF)
-set(YAML_CPP_INSTALL_CMAKEDIR
-    "${CMAKE_INSTALL_PREFIX}/lib/cmake/yaml-cpp"
-    CACHE STRING "" FORCE)
-set(BUILD_TESTING OFF CACHE BOOL "" FORCE) # CTest 타겟 생성 방지
-add_subdirectory(${CMAKE_SOURCE_DIR}/external/yaml-cpp yaml-cpp)
+# TODO : Enable the yaml-cpp when the engine uses it
+# set(YAML_BUILD_SHARED_LIBS true)
+# set(YAML_CPP_BUILD_TOOLS OFF)
+# set(YAML_CPP_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+# set(YAML_CPP_INSTALL OFF)
+# set(YAML_CPP_INSTALL_CMAKEDIR
+#     "${CMAKE_INSTALL_PREFIX}/lib/cmake/yaml-cpp"
+#     CACHE STRING "" FORCE)
+# set(BUILD_TESTING OFF CACHE BOOL "" FORCE) # CTest 타겟 생성 방지
+# add_subdirectory(${CMAKE_SOURCE_DIR}/external/yaml-cpp yaml-cpp)
 
 # ------ Set the properties the executable program ------ #
 set(MAIN_DIR ${CMAKE_CURRENT_SOURCE_DIR})
