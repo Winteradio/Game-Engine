@@ -41,13 +41,16 @@ A C++ game engine built from scratch for Windows, with an OpenGL renderer that s
 Tested on Windows with MSVC in Release mode. Requires CMake 3.20 or later.
 
 ```powershell
-git clone --recursive https://github.com/Winteradio/Game-Engine.git
+git clone https://github.com/Winteradio/Game-Engine.git
 cd Game-Engine
+git submodule update --init
 cmake -S . -B build
 cmake --build build --config Release
 cd build
 ./Release/GameEngine.exe
 ```
+
+Do not use `--recursive`. The build only uses the submodules at the top level.
 
 Run the executable from the `build` folder because it reads files from `../asset`.
 
